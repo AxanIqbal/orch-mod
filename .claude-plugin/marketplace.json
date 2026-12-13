@@ -1,0 +1,13 @@
+{
+  "name": "orch-mod",
+  "owner": {
+    "name": "Ahsan Iqbal"
+  },
+  "plugins": [
+    {
+      "name": "orchestration",
+      "source": "./",
+      "description": "Enforces lead/subagent Orchestration Mode: routes subagent models, prepends a subagent preamble, blocks lead edits and nested delegation, requires commit review, refuses dangerous shell commands."
+    }
+  ]
+}

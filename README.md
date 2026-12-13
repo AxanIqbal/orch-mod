@@ -2,6 +2,14 @@
 
 Global: every hook and command runs in any session root, on any project and platform (macOS, Linux, Windows). Home and temp directories (for example `/home/dev` and `/tmp`, or `C:\Users\dev` on Windows) come from the runtime environment (`HOME`, else `USERPROFILE`; `TMPDIR`, `TEMP`, `TMP`), never a hardcoded path.
 
+## Install
+
+Requires Claude Code 2.1.275 or later.
+
+```
+/plugin install orchestration --marketplace AxanIqbal/orch-mod
+```
+
 ## Enforcement
 
 `/orch off` lifts every refusal below (routing and the preamble stay on).
